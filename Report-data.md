@@ -20,6 +20,10 @@ define old to be untouched for >1 hr, then sort by size descending
 
 * percentages of media type
 
+DONE, verified with fake data
+Note:  percentages are rounded off to the nearest percent.  They may not all add up to 100%
+(but it will be close)
+
 
 
 extras:  (all done)
