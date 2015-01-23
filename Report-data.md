@@ -18,6 +18,9 @@ define old to be untouched for >1 hr, then sort by size descending
 * Size of shared data on quota
 * List of files with expiration
 
+* percentages of media type
+
+
 
 extras:  (all done)
 * number of each extension
