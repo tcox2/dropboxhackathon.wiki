@@ -1,5 +1,4 @@
-Welcome to the dropboxhackathon wiki! 
+# Welcome
 
-Team 25
-
-[Developer Information](https://www.github.com/tcox2/dropboxhackathon/wiki/Developer_Information)
+* [Developer Information](https://www.github.com/tcox2/dropboxhackathon/wiki/Developer_Information)
+* [Report data](https://www.github.com/tcox2/dropboxhackathon/wiki/Report%20data)
