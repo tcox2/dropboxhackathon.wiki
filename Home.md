@@ -1,5 +1,5 @@
-Welcome to the dropboxhackathon wiki!
+Welcome to the dropboxhackathon wiki! 
 
-Dropbox App key: 5qrvnudv5gltoy8
+Team 25
 
-Dropbox App secret: ystltok87pzc6ue
+[Developer Information](https://www.github.com/tcox2/dropboxhackathon/wiki/Developer_Information)
