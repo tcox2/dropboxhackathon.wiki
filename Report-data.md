@@ -9,6 +9,9 @@ done, verified with fake data only so far
 done, verified with fake data only so far
 
 * Least used big files (last modified attribute in descending order by file size)
+
+define old to be untouched for >1 hr, then sort by size descending
+
 * How many inserts, deletes and updates in the last x period of time
 * Most active contributors
 * Quote change since last report
