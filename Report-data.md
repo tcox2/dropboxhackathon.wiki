@@ -12,6 +12,9 @@ done, verified with fake data only so far
 
 define old to be untouched for >1 hr, then sort by size descending
 
+DONE, verified with fake data only so far
+
+
 * How many inserts, deletes and updates in the last x period of time
 * Most active contributors
 * Quote change since last report
